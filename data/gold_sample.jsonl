@@ -1,0 +1,12 @@
+{"id": "s01", "text": "S 3 dd 1 tab pc", "form": null, "gold": {"dose": 1, "dose_unit": "tablet", "frequency_per_day": 3, "as_needed": false, "route": "oral", "timing": "after_meal"}, "validated_by": null}
+{"id": "s02", "text": "s.t.d.d. tab I a.c.", "form": null, "gold": {"dose": 1, "dose_unit": "tablet", "frequency_per_day": 3, "as_needed": false, "route": "oral", "timing": "before_meal"}, "validated_by": null}
+{"id": "s03", "text": "3 dd gtt II o.d.s.", "form": "eye_drops", "gold": {"dose": 2, "dose_unit": "drop", "frequency_per_day": 3, "as_needed": false, "route": "ophthalmic", "site": "both_eyes"}, "validated_by": null}
+{"id": "s04", "text": "4 dd gtt I od", "form": "eye_drops", "gold": {"dose": 1, "dose_unit": "drop", "frequency_per_day": 4, "as_needed": false, "route": "ophthalmic", "site": "right_eye"}, "validated_by": null}
+{"id": "s05", "text": "3 dd 1 tab p.r.n. febr", "form": null, "gold": {"dose": 1, "dose_unit": "tablet", "frequency_per_day": 3, "as_needed": true, "route": "oral", "indication": "fever"}, "validated_by": null}
+{"id": "s06", "text": "q 6 h 1 tab prn dolor", "form": null, "gold": {"dose": 1, "dose_unit": "tablet", "interval_hours": 6, "as_needed": true, "route": "oral", "indication": "pain"}, "validated_by": null}
+{"id": "s07", "text": "2 dd u.e.", "form": "ointment", "gold": {"frequency_per_day": 2, "as_needed": false, "route": "topical"}, "validated_by": null}
+{"id": "s08", "text": "3 dd cth I pc", "form": "syrup", "gold": {"dose": 1, "dose_unit": "teaspoon", "frequency_per_day": 3, "as_needed": false, "route": "oral", "timing": "after_meal"}, "validated_by": null}
+{"id": "s09", "text": "1 dd 1 caps hs", "form": null, "gold": {"dose": 1, "dose_unit": "capsule", "frequency_per_day": 1, "as_needed": false, "route": "oral", "timing": "bedtime"}, "validated_by": null}
+{"id": "s10", "text": "2 dd 1/2 tab", "form": null, "gold": {"dose": 0.5, "dose_unit": "tablet", "frequency_per_day": 2, "as_needed": false, "route": "oral"}, "validated_by": null}
+{"id": "s11", "text": "3 dd c 1", "form": "syrup", "gold": {"dose": 1, "dose_unit": "tablespoon", "frequency_per_day": 3, "as_needed": false, "route": "oral"}, "validated_by": null}
+{"id": "s12", "text": "3 kali sehari 1 kapsul selama 5 hari", "form": null, "gold": {"dose": 1, "dose_unit": "capsule", "frequency_per_day": 3, "as_needed": false, "route": "oral", "duration_days": 5}, "validated_by": null}
